@@ -1330,12 +1330,12 @@ const config: HardhatUserConfig = {
       url: vars.get("DOTONE_MAINNET_URL", "https://rpc.dotone.online"),
       accounts,
     },
-    oysbioChainTestnet: {
+    oysBioChainTestnet: {
       chainId: 69798,
       url: vars.get("OYSBIOCHAIN_TESTNET_URL", "https://testnet-rpc.oys.bio"),
       accounts,
     },
-    oysbioChainMain: {
+    oysBioChainMain: {
       chainId: 69797,
       url: vars.get("OYSBIOCHAIN_MAINNET_URL", "https://rpc.oys.bio"),
       accounts,
