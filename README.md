@@ -2279,6 +2279,7 @@ To verify a deployed [`CreateX`](./src/CreateX.sol) contract on a block explorer
 - [Shibarium](https://shibariumscan.io/address/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed)
 - [DotOne Smart Chain](https://dotscan.one/address/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed)
 - [OysBio Chain](https://explorer.oys.bio/address/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed)
+- [Alpen](https://explorer.mainnet.alpen.org/address/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed)
 
 #### Ethereum Test Networks
 
@@ -2385,6 +2386,7 @@ To verify a deployed [`CreateX`](./src/CreateX.sol) contract on a block explorer
 - [Tezos X Testnet (Previewnet)](https://blockscout.previewnet.tezosx.nomadic-labs.com/address/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed)
 - [Shibarium Sepolia Testnet (Puppynet)](https://puppyscan.shib.io/address/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed)
 - [OysBio Chain Testnet](https://explorer-testnet.oys.bio/address/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed)
+- [Alpen Testnet](https://explorer.testnet.alpen.org/address/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed)
 
 ## Integration With External Tooling
 

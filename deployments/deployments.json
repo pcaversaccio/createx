@@ -773,6 +773,14 @@
     ]
   },
   {
+    "name": "Alpen",
+    "chainId": 29032,
+    "urls": [
+      "https://explorer.mainnet.alpen.org/address/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed",
+      "https://repo.sourcify.dev/29032/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed"
+    ]
+  },
+  {
     "name": "Sepolia",
     "chainId": 11155111,
     "urls": [
@@ -1500,6 +1508,14 @@
     "chainId": 69798,
     "urls": [
       "https://explorer-testnet.oys.bio/address/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed"
+    ]
+  },
+  {
+    "name": "Alpen Testnet",
+    "chainId": 20310,
+    "urls": [
+      "https://explorer.testnet.alpen.org/address/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed",
+      "https://repo.sourcify.dev/20310/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed"
     ]
   }
 ]

@@ -2,13 +2,13 @@
   "lib/forge-std": {
     "branch": {
       "name": "master",
-      "rev": "0f3a88a9538104c733032f353a1b29d91efc727d"
+      "rev": "429be6ed31a005436cf769b5919680a53d3cefac"
     }
   },
   "lib/openzeppelin-contracts": {
     "branch": {
       "name": "master",
-      "rev": "bebb0c122d48b19ba6e2b161721d325f4c4cce0a"
+      "rev": "333eff14b3ba9b93717f9f1a2c177d7235f660f6"
     }
   },
   "lib/solady": {
