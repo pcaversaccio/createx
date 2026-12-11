@@ -1340,6 +1340,16 @@ const config: HardhatUserConfig = {
       url: vars.get("OYSBIOCHAIN_MAINNET_URL", "https://rpc.oys.bio"),
       accounts,
     },
+    alpenTestnet: {
+      chainId: 20310,
+      url: vars.get("ALPEN_TESTNET_URL", "https://alpen.testnet.alpen.org"),
+      accounts,
+    },
+    alpenMain: {
+      chainId: 29032,
+      url: vars.get("ALPEN_MAINNET_URL", "https://alpen.mainnet.alpen.org"),
+      accounts,
+    },
   },
   contractSizer: {
     alphaSort: true,
@@ -1676,6 +1686,9 @@ const config: HardhatUserConfig = {
       shibariumTestnet: vars.get("SHIBARIUM_API_KEY", ""),
       // For DotOne Smart Chain mainnet
       dotOne: vars.get("DOTONE_API_KEY", ""),
+      // For Alpen testnet & mainnet
+      alpen: vars.get("ALPEN_API_KEY", ""),
+      alpenTestnet: vars.get("ALPEN_API_KEY", ""),
     },
     customChains: [
       {
@@ -3187,6 +3200,22 @@ const config: HardhatUserConfig = {
         urls: {
           apiURL: "https://dotscan.one/api",
           browserURL: "https://dotscan.one",
+        },
+      },
+      {
+        network: "alpen",
+        chainId: 29032,
+        urls: {
+          apiURL: "https://explorer.mainnet.alpen.org/api",
+          browserURL: "https://explorer.mainnet.alpen.org",
+        },
+      },
+      {
+        network: "alpenTestnet",
+        chainId: 20310,
+        urls: {
+          apiURL: "https://explorer.testnet.alpen.org/api",
+          browserURL: "https://explorer.testnet.alpen.org",
         },
       },
     ],
