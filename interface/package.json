@@ -43,7 +43,7 @@
     "@eslint/js": "10.0.1",
     "@next/eslint-plugin-next": "16.5.1",
     "@tailwindcss/postcss": "4.3.5",
-    "@trivago/prettier-plugin-sort-imports": "6.0.3",
+    "@trivago/prettier-plugin-sort-imports": "6.1.0",
     "@types/node": "26.6.11",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
@@ -59,6 +59,6 @@
     "prettier-plugin-tailwindcss": "0.8.1",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.74.0"
+    "typescript-eslint": "8.75.0"
   }
 }
