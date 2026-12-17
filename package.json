@@ -21,7 +21,7 @@
   },
   "author": "pcaversaccio (https://pcaversaccio.com), Matt Solomon (https://mattsolomon.dev)",
   "license": "AGPL-3.0-only",
-  "packageManager": "pnpm@12.28.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "clean": "hardhat clean && forge clean",
     "test": "forge test --out forge-artifacts",
@@ -283,7 +283,7 @@
     "@typechain/ethers-v6": "0.5.1",
     "@typechain/hardhat": "9.1.0",
     "eslint": "10.16.0",
-    "eslint-config-prettier": "10.1.9",
+    "eslint-config-prettier": "10.2.0",
     "ethers": "6.17.0",
     "globals": "17.15.0",
     "hardhat": "2.30.0",
