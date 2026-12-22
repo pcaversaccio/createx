@@ -290,12 +290,12 @@
     "hardhat-abi-exporter": "2.11.0",
     "hardhat-contract-sizer": "2.10.1",
     "hardhat-gas-reporter": "2.3.0",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "prettier-plugin-solidity": "2.5.0",
     "solhint": "6.2.5",
     "ts-node": "10.9.2",
     "typechain": "8.3.2",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.75.0"
+    "typescript-eslint": "8.76.0"
   }
 }
