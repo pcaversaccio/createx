@@ -8,13 +8,13 @@
   "lib/openzeppelin-contracts": {
     "branch": {
       "name": "master",
-      "rev": "105ba5cd269c1d27fe997abbde1005084612880b"
+      "rev": "2b7bc6f0a0e919d94291716647d6df32204ed40e"
     }
   },
   "lib/solady": {
     "branch": {
       "name": "main",
-      "rev": "017c8fcfb811e944408787e1b983f545039630da"
+      "rev": "213c210e269b143b8e5728ac823aa71dbad2719d"
     }
   }
 }
