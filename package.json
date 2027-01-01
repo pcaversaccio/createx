@@ -262,6 +262,8 @@
     "deploy:oysbiochainmain": "hardhat run --no-compile --network oysBioChainMain scripts/deploy.ts",
     "deploy:alpentestnet": "hardhat run --no-compile --network alpenTestnet scripts/deploy.ts",
     "deploy:alpenmain": "hardhat run --no-compile --network alpenMain scripts/deploy.ts",
+    "deploy:aeretestnet": "hardhat run --no-compile --network aereTestnet scripts/deploy.ts",
+    "deploy:aeremain": "hardhat run --no-compile --network aereMain scripts/deploy.ts",
     "prettier:check": "prettier -c \"**/*.{js,ts,md,sol,json,yml,yaml}\"",
     "prettier:check:interface": "pnpm -C interface prettier:check",
     "prettier:fix": "prettier -w \"**/*.{js,ts,md,sol,json,yml,yaml}\"",

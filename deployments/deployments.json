@@ -781,6 +781,14 @@
     ]
   },
   {
+    "name": "Aere Network",
+    "chainId": 2800,
+    "urls": [
+      "https://explorer.aere.network/address/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed",
+      "https://repo.sourcify.dev/2800/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed"
+    ]
+  },
+  {
     "name": "Sepolia",
     "chainId": 11155111,
     "urls": [
@@ -1516,6 +1524,13 @@
     "urls": [
       "https://explorer.testnet.alpen.org/address/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed",
       "https://repo.sourcify.dev/20310/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed"
+    ]
+  },
+  {
+    "name": "Aere Network Testnet",
+    "chainId": 28001,
+    "urls": [
+      "https://aere.network/testnet-explorer/address/0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed"
     ]
   }
 ]
