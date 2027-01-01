@@ -1350,6 +1350,16 @@ const config: HardhatUserConfig = {
       url: vars.get("ALPEN_MAINNET_URL", "https://alpen.mainnet.alpen.org"),
       accounts,
     },
+    aereTestnet: {
+      chainId: 28001,
+      url: vars.get("AERE_TESTNET_URL", "https://testnet-rpc.aere.network"),
+      accounts,
+    },
+    aereMain: {
+      chainId: 2800,
+      url: vars.get("AERE_MAINNET_URL", "https://rpc.aere.network"),
+      accounts,
+    },
   },
   contractSizer: {
     alphaSort: true,
