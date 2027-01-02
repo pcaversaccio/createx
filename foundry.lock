@@ -8,7 +8,7 @@
   "lib/openzeppelin-contracts": {
     "branch": {
       "name": "master",
-      "rev": "2b7bc6f0a0e919d94291716647d6df32204ed40e"
+      "rev": "db61a2b40d61447c4a4bb11d9aaef35909679b81"
     }
   },
   "lib/solady": {
