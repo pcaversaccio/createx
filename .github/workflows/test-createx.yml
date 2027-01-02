@@ -195,7 +195,7 @@ jobs:
         run: lcov --remove lcov.info 'test/*' --output-file lcov.info --rc lcov_branch_coverage=1
 
       - name: Verify minimum coverage
-        uses: zgosalvez/github-actions-report-lcov@2a73236a4b2d358e5a9e98f2bf91029b915bc484 # v7.2.4
+        uses: zgosalvez/github-actions-report-lcov@4b6c96888c93c08ba03b8503569fc501f0ba4dc1 # v8.0.0
         with:
           coverage-files: ./lcov.info
           minimum-coverage: 100
